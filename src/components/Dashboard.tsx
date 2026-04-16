@@ -380,7 +380,7 @@ const Dashboard: React.FC<DashboardProps> = ({ userEmail, isPremiumUser, onLogou
         <div className="content-page home-page">
           <header className="page-header">
             <h1>Welcome to DealSprout</h1>
-            <p>Your one-stop shop for the best deals in your neighborhood.</p>
+            <p>Your one-stop shop for the best deals in your city.</p>
           </header>
 
           <div className="advertising-bar">
