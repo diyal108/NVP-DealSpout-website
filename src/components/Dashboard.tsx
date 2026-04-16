@@ -687,6 +687,7 @@ const Dashboard: React.FC<DashboardProps> = ({ userEmail, isPremiumUser, onLogou
         <nav className="top-nav">
           <div className="user-info">
             <div className="user-profile-meta">
+              <img src="/images/logo2.png" alt="DealSprout Logo" className="nav-logo" />
               <img src="https://placehold.co/100x100/6b46c1/white?text=DP" alt="Profile" className="profile-pic" />
               <div className="user-text-meta">
                 <span className="user-name">{userEmail}</span>

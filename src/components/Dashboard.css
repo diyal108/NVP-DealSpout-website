@@ -428,6 +428,12 @@
   border: 2px solid white;
 }
 
+.nav-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
 .profile-pic {
   width: 42px;
   height: 42px;

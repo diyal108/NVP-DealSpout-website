@@ -146,6 +146,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLogin }) => {
     <div className="login-container">
       <div className="login-card">
         <div className="login-header">
+          <img src="/images/logo2.png" alt="DealSprout Logo" className="login-logo" />
           <h1 className="logo-text">DealSprout</h1>
           <p>
             {isLogin 
